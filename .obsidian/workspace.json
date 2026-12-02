@@ -38,6 +38,20 @@
             }
           },
           {
+            "id": "f89176aa056216c9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Daily/2026-12-02.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-02"
+            }
+          },
+          {
             "id": "971952b1ab57c60b",
             "type": "leaf",
             "state": {
@@ -50,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -248,11 +262,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4655e294148b9e11",
+  "active": "f89176aa056216c9",
   "lastOpenFiles": [
+    "Daily/2026-12-02.md",
+    "Creative/Art/Art Milestones - v2.md",
     "Reference/Troubleshooting/SSH Password Prompt Fix.md",
     "conflict-files-obsidian-git.md",
-    "Creative/Art/Art Milestones - v2.md",
     "Reference/Comcast/Order Gateway Service (OGS).md",
     "Creative/Art/Warmups and Exercises.md",
     "Areas/Five Year Plan/Interests and Personal Growth/Data Science and Engineering/Overview.md",
@@ -281,7 +296,6 @@
     "Inbox/Productivity Problems and Points of Friction.md",
     "Projects/Personal Data Hub/Overview - Personal Data Hub.md",
     "Inbox/Ideas.md",
-    "Inbox/Tasks.md",
     "Areas/Five Year Plan/Interests and Personal Growth/Data Science and Engineering/Untitled 1",
     "Areas/Five Year Plan/Interests and Personal Growth/Data Science and Engineering/Untitled",
     "Areas/Five Year Plan/Interests and Personal Growth/Data Science and Engineering",
