@@ -40,6 +40,23 @@
           {
             "id": "032f8782b95c8743",
             "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Research/The Great Feminization.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "The Great Feminization"
+            }
+          },
+          {
+            "id": "5311d38914b157d4",
+            "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
@@ -47,6 +64,7 @@
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
               "title": "2026-12-04"
             }
@@ -253,6 +271,8 @@
   "active": "032f8782b95c8743",
   "lastOpenFiles": [
     "Daily/2026-12-04.md",
+    "Helen Helen Andrews.md",
+    "Research/The Great Feminization.md",
     "conflict-files-obsidian-git.md",
     "Daily/2026-12-02.md",
     "Pasted image 20261125103955.png",
@@ -283,8 +303,6 @@
     "Creative/Art/Art Milestones - v1.md",
     "Creative/Art/Art Learning Resource Directory.md",
     "Creative/Art",
-    "Projects/Project Proteus/Mission Statement.md",
-    "Projects/Project Proteus/Scratch Pad.md",
     "Projects/Project Proteus",
     "Areas/Five Year Plan/Interests and Personal Growth/Data Science and Engineering/Untitled 1",
     "Areas/Five Year Plan/Interests and Personal Growth/Data Science and Engineering/Untitled",
