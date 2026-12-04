@@ -85,10 +85,14 @@
             "id": "698e5b9065b097b7",
             "type": "leaf",
             "state": {
-              "type": "hearth-home-view",
-              "state": {},
-              "icon": "hearth-crystal",
-              "title": "Home"
+              "type": "markdown",
+              "state": {
+                "file": "Creative/Art/Ornamental Illustration Resources.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ornamental Illustration Resources"
             }
           },
           {
@@ -106,7 +110,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -314,10 +318,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1787ec92e5336887",
+  "active": "698e5b9065b097b7",
   "lastOpenFiles": [
-    "Creative/Film/Children Of The Corn.md",
+    "Creative/Art/Ornamental Illustration Resources.md",
     "Creative/Film/The Matrix.md",
+    "Creative/Film/Children Of The Corn.md",
     "Creative/Film",
     "Pasted image 20261005115948.png",
     "Attachments",
@@ -351,7 +356,6 @@
     "Inbox/Ideas.md",
     "Projects/Personal Data Hub/Overview - Personal Data Hub.md",
     "Projects/Personal Data Hub/Log - Personal Data Hub.md",
-    "Projects/Project Proteus/Untitled.md",
     "Projects/Project Proteus",
     "Areas/Five Year Plan/Interests and Personal Growth/Data Science and Engineering",
     "Areas/Five Year Plan/Interests and Personal Growth",
