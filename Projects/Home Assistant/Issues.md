@@ -34,6 +34,7 @@
     `async_forward_entry_setup`.
   - Deprecated integration constant also detected.
   - HACS reports the repository as removed due to inactivity.
+  - **Solution** (On Hold): [[Govee2MQTT Active Bug]]
 
 - [ ] Fix LG ThinQ authentication.
   - `smartthinq_sensors` cannot authenticate.

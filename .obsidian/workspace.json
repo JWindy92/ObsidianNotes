@@ -75,12 +75,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Projects/Home Assistant/Issues.md",
+                "file": "Projects/Home Assistant/Troubleshooting/Govee2MQTT Active Bug.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Issues"
+              "title": "Govee2MQTT Active Bug"
             }
           }
         ],
@@ -294,8 +294,10 @@
   },
   "active": "66e2290bef4841fb",
   "lastOpenFiles": [
-    "Projects/Home Assistant/Server Network Configuration Cleanup.md",
     "Projects/Home Assistant/Issues.md",
+    "Projects/Home Assistant/Troubleshooting/Govee2MQTT Active Bug.md",
+    "Projects/Home Assistant/Troubleshooting",
+    "Projects/Home Assistant/Server Network Configuration Cleanup.md",
     "Creative/Art/Tree Drawing Resources.md",
     "Notes/My Needs.md",
     "conflict-files-obsidian-git.md",
@@ -326,13 +328,10 @@
     "Reference/Comcast/AES IVI File Generator.md",
     "Creative/Art/Art Milestones - v1.md",
     "Creative/Art/Art Milestones - v2.md",
-    "Creative/Art/Art Learning Resource Directory.md",
-    "Creative/Art/Cross Hatching.md",
     "Creative/Art",
     "Research/Sex Trafficking",
     "Projects/Project Proteus",
     "Areas/Five Year Plan/Interests and Personal Growth/Data Science and Engineering",
-    "Areas/Five Year Plan/Interests and Personal Growth",
     "Untitled 1.canvas"
   ]
 }
