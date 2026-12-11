@@ -8,83 +8,39 @@
         "type": "tabs",
         "children": [
           {
-            "id": "93b60ab3337b0dae",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Projects/Personal Data Hub/Log - Personal Data Hub.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "Log - Personal Data Hub"
-            }
-          },
-          {
-            "id": "fd93a48dd276bb27",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Inbox/Tasks.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "Tasks"
-            }
-          },
-          {
-            "id": "126310671e6ed892",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Creative/Art/Art Milestones - v2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Art Milestones - v2"
-            }
-          },
-          {
-            "id": "6a18272ff4dbc912",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Inbox/Ideas.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "Ideas"
-            }
-          },
-          {
             "id": "66e2290bef4841fb",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Projects/Home Assistant/Troubleshooting/Govee2MQTT Active Bug.md",
+                "file": "Projects/Home Assistant/TODOs.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "Govee2MQTT Active Bug"
+              "title": "TODOs"
+            }
+          },
+          {
+            "id": "f4730b2ffff69026",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projects/Home Assistant/Issues.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Issues"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -292,16 +248,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "66e2290bef4841fb",
+  "active": "f4730b2ffff69026",
   "lastOpenFiles": [
-    "Projects/Home Assistant/Issues.md",
+    "Projects/Home Assistant/TODOs.md",
+    "Inbox/Ideas.md",
+    "Projects/Home Assistant/Future Automations.md",
     "Projects/Home Assistant/Troubleshooting/Govee2MQTT Active Bug.md",
+    "Projects/Home Assistant/Issues.md",
     "Projects/Home Assistant/Troubleshooting",
     "Projects/Home Assistant/Server Network Configuration Cleanup.md",
     "Creative/Art/Tree Drawing Resources.md",
     "Notes/My Needs.md",
     "conflict-files-obsidian-git.md",
-    "Inbox/Ideas.md",
     "Research/The Great Feminization.md",
     "Daily/2026-12-04.md",
     "Creative/Film/The Matrix.md",
@@ -327,7 +285,6 @@
     "Reference/Comcast/Innovation",
     "Reference/Comcast/AES IVI File Generator.md",
     "Creative/Art/Art Milestones - v1.md",
-    "Creative/Art/Art Milestones - v2.md",
     "Creative/Art",
     "Research/Sex Trafficking",
     "Projects/Project Proteus",

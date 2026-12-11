@@ -1,0 +1,2 @@
+ - [ ] Create dashboard element/alert for govee2mqtt open issues
+ - [ ] 
