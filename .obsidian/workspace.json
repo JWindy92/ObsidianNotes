@@ -39,8 +39,7 @@
               "title": "Issues"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -248,13 +247,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f4730b2ffff69026",
+  "active": "66e2290bef4841fb",
   "lastOpenFiles": [
+    "Projects/Home Assistant/Issues.md",
     "Projects/Home Assistant/TODOs.md",
     "Inbox/Ideas.md",
     "Projects/Home Assistant/Future Automations.md",
     "Projects/Home Assistant/Troubleshooting/Govee2MQTT Active Bug.md",
-    "Projects/Home Assistant/Issues.md",
     "Projects/Home Assistant/Troubleshooting",
     "Projects/Home Assistant/Server Network Configuration Cleanup.md",
     "Creative/Art/Tree Drawing Resources.md",
