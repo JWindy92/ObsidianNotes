@@ -8,12 +8,14 @@
   - Detected at `10.0.0.160`.
   - Reports the same Home Assistant instance ID as this installation.
   - Determine whether this is an old instance, duplicate installation, or cloned configuration.
+  - **NOTE**: Old HASS on Pi. Saved until we can port the Z-Wave network
 
 - [ ] Investigate Wemo SSDP multicast errors.
   - `Address already in use` on `10.0.0.203`.
   - `No buffer space available` on several Docker bridge interfaces.
   - Wemo discovery responder thread crashes.
   - Review Docker networking, multicast interfaces, and network mode.
+  - Steps to fix: [[Server Network Configuration Cleanup]]
 
 - [ ] Review Bluetooth container permissions.
   - Missing `NET_ADMIN` and `NET_RAW` capabilities.
