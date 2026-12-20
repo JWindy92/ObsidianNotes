@@ -4,111 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "b11fc3ae40c9d78c",
+        "id": "8319aab6c15feacd",
         "type": "tabs",
         "children": [
           {
-            "id": "7c39a7cd6667bbd6",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Reference/Comcast/Order Gateway Service (OGS).md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "Order Gateway Service (OGS)"
-            }
-          },
-          {
-            "id": "4655e294148b9e11",
+            "id": "beb565aceba1217a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Creative/Art/Art Milestones - v2.md",
+                "file": "AI_Operations_Deployment_Guide.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Art Milestones - v2"
-            }
-          },
-          {
-            "id": "032f8782b95c8743",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Research/The Great Feminization.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "The Great Feminization"
-            }
-          },
-          {
-            "id": "1d49fe722682c2d7",
-            "type": "leaf",
-            "state": {
-              "type": "hearth-home-view",
-              "state": {},
-              "icon": "hearth-crystal",
-              "title": "Home"
-            }
-          },
-          {
-            "id": "f852517e023d312b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Areas/Five Year Plan/Budget.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Budget"
-            }
-          },
-          {
-            "id": "5311d38914b157d4",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Daily/2026-12-04.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "2026-12-04"
-            }
-          },
-          {
-            "id": "d85e3846139eb2bc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Projects/Home Assistant/Troubleshooting/Govee2MQTT Active Bug.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Govee2MQTT Active Bug"
+              "title": "AI_Operations_Deployment_Guide"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -245,13 +158,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/The GATE Program Conspiracy.md",
+                "file": "AI_Operations_Deployment_Guide.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of The GATE Program Conspiracy"
+              "title": "Outline"
             }
           },
           {
@@ -285,7 +198,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -306,13 +219,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d85e3846139eb2bc",
+  "active": "b67b3c7081c00a37",
   "lastOpenFiles": [
+    "AI_Operations_Deployment_Guide.md",
+    "Projects/Home Assistant/Troubleshooting/Govee2MQTT Active Bug.md",
     "Projects/Home Assistant/Issues.md",
     "Daily/2026-12-04.md",
     "conflict-files-obsidian-git.md",
     "Areas/Five Year Plan/Budget.md",
-    "Projects/Home Assistant/Troubleshooting/Govee2MQTT Active Bug.md",
     "Projects/Home Assistant/Troubleshooting",
     "Projects/Home Assistant/TODOs.md",
     "Projects/Home Assistant/Server Network Configuration Cleanup.md",
@@ -339,7 +253,6 @@
     "Reference/Comcast/Innovation",
     "Reference/Comcast/AES IVI File Generator.md",
     "Reference/Troubleshooting",
-    "Reference/Data Visualization Stack.md",
     "Research/Sex Trafficking",
     "Creative/Art",
     "Projects/Project Proteus",
