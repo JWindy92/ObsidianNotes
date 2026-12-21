@@ -1,43 +1,48 @@
 # Financial Planning — Priority Checklist
 
 ## Income (4)
-- [ ] John's biweekly take-home pay: $
-- [ ] Stefanie's biweekly take-home pay: $
-- [ ] Expected annual bonuses: $
+- [x] John's biweekly take-home pay: $3375
+- [x] Stefanie's biweekly take-home pay: $2028
+- [x] Expected annual bonuses: 
+	- John: 5-8% (before taxes)
+	- Stef: 15% (before taxes)
 - [ ] Annual RSU vesting value: $
 
 ## Assets & Savings (9)
-- [ ] John's checking balance: $
-- [ ] John's savings balance: $
-- [ ] Stefanie's checking balance: $
-- [ ] Stefanie's savings balance: $
-- [ ] Joint checking balance: $
-- [ ] Joint savings balance: $
+- [x] John's checking balance: $4845.66
+- [x] John's savings balance: $10907.32
+- [x] Stefanie's checking balance: $821.00
+- [x] Stefanie's savings balance: $553.00
+- [x] Joint checking balance: $765.47
+- [x] Joint savings balance: $2103.10
 - [ ] Stefanie's retirement account balances: $
-- [ ] Stefanie's other investment balances: $
+- [ ] Stefanie's other investment balances: 
+	- [ ] Vanguard: ~$ 
 - [ ] Stefanie's retirement contribution and employer match: %
 
 ## Property & Debt (5)
-- [ ] Estimated current home value: $
-- [ ] Remaining mortgage principal: $
-- [ ] Mortgage interest rate: %
+- [x] Estimated current home value: $455,800 (Zestimate)
+- [x] Remaining mortgage principal: $323,468.43
+- [x] Mortgage interest rate: 3.75%
 - [ ] Remaining vehicle loan balances: $
-- [ ] Other outstanding debts: $
+- [ ] Other outstanding debts: 
+	- [x] Stefanie Student Loans: $8000
+	- [ ] Stefanie Car Loan: $
 
 ## Household Spending (5)
-- [ ] Exact monthly recurring expenses: $
-- [ ] Average monthly groceries: $
-- [ ] Average monthly gas/transportation: $ 
-- [ ] Average monthly discretionary spending: $
-- [ ] Annual irregular expenses (maintenance, gifts, etc.): $
+- [ ] Exact monthly recurring expenses: $3830.22 (may change)
+- [x] Average monthly groceries: ~$450
+- [x] Average monthly gas/transportation: $290
+- [ ] Average monthly discretionary spending: Not sure, trying to figure out what we can budget for
+- [ ] Annual irregular expenses (maintenance, gifts, etc.): Not sure, trying to figure out what we can budget for
 
 ## Five-Year Goals (6)
-- [ ] Expected daycare start date: Feb 8th
-- [ ] Cabo vacation budget: $10000-15000
-- [ ] Next house target purchase price: $600000 (+/-$50000)
+- [x] Expected daycare start date: Feb 8th
+- [x] Cabo vacation budget: $10000-15000
+- [x] Next house target purchase price: $600000 (+/-$50000)
 	- Need more storage, 2 baths, 4-5 bedrooms (roughly)
-- [ ] Preferred moving year: 2030-2032
-- [ ] Plans/timeline for additional children: Next child in next 3-5 years
+- [x] Preferred moving year: 2030-2032
+- [x] Plans/timeline for additional children: Next child in next 3-5 years
 	- Need to move when 2nd child comes
 - [ ] Anticipated vehicle replacement costs/timeline:
 
