@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AI_Operations_Deployment_Guide.md",
+                "file": "Projects/Automated Assistant/Improvements & Bugs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AI_Operations_Deployment_Guide"
+              "title": "Improvements & Bugs"
             }
           }
         ]
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "AI_Operations_Deployment_Guide.md",
+                "file": "Projects/Automated Assistant/Improvements & Bugs.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -198,7 +198,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -219,9 +219,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b67b3c7081c00a37",
+  "active": "9207d20e94b6f957",
   "lastOpenFiles": [
     "AI_Operations_Deployment_Guide.md",
+    "Projects/Automated Assistant/Improvements & Bugs.md",
+    "Projects/Automated Assistant",
     "Projects/Home Assistant/Troubleshooting/Govee2MQTT Active Bug.md",
     "Projects/Home Assistant/Issues.md",
     "Daily/2026-12-04.md",
@@ -251,13 +253,11 @@
     "Reference/Comcast/OGS",
     "Reference/Comcast/Innovation/Local MCP Server Benefits.md",
     "Reference/Comcast/Innovation",
-    "Reference/Comcast/AES IVI File Generator.md",
     "Reference/Troubleshooting",
     "Research/Sex Trafficking",
     "Creative/Art",
     "Projects/Project Proteus",
     "Areas/Five Year Plan/Interests and Personal Growth/Data Science and Engineering/Untitled 1",
-    "Areas/Five Year Plan/Interests and Personal Growth/Data Science and Engineering/Untitled",
     "Pasted image 20261005115948.png"
   ]
 }
