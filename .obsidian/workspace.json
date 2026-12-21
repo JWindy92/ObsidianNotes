@@ -52,9 +52,19 @@
               "icon": "lucide-file",
               "title": "Budget"
             }
+          },
+          {
+            "id": "5bd565ce77c1a1f2",
+            "type": "leaf",
+            "state": {
+              "type": "hearth-home-view",
+              "state": {},
+              "icon": "hearth-crystal",
+              "title": "Home"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -262,10 +272,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5fa8770bcd3f618d",
+  "active": "5bd565ce77c1a1f2",
   "lastOpenFiles": [
-    "Projects/Home Assistant/TODOs.md",
     "Areas/Five Year Plan/Budget.md",
+    "Projects/Home Assistant/TODOs.md",
     "Projects/Home Assistant/Issues.md",
     "Inbox/Ideas.md",
     "Projects/Home Assistant/Future Automations.md",
