@@ -13,7 +13,7 @@ Our primary digital audio workstation (DAW).
 - [x] Visit https://www.tracktion.com/products/waveform-free
 - [x] Create a free Tracktion account.
 - [x] Download Waveform Free.
-- [ ] Run the installer.
+- [x] Run the installer.
 - [ ] Launch Waveform.
 - [ ] Navigate to Settings → Licensing.
 - [ ] Select Refresh Licenses and sign in.
