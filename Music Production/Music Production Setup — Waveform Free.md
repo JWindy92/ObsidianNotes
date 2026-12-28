@@ -42,9 +42,9 @@ decide to switch DAWs in the future.
 
 A collection of individual audio processing effects.
 
-- [ ] Visit https://kilohearts.com/products/kilohearts_essentials
-- [ ] Create an account and download the installer.
-- [ ] Install the free Essentials collection.
+- [x] Visit https://kilohearts.com/products/kilohearts_essentials
+- [x] Create an account and download the installer.
+- [x] Install the free Essentials collection.
 
 Includes useful tools for:
 - Distortion
@@ -60,15 +60,15 @@ Includes useful tools for:
 
 Excellent for expansive, ethereal soundscapes.
 
-- [ ] Visit https://valhalladsp.com/shop/reverb/valhalla-supermassive/
-- [ ] Download and install the VST3 plugin.
+- [x] Visit https://valhalladsp.com/shop/reverb/valhalla-supermassive/
+- [x] Download and install the VST3 plugin.
 
 ### Voxengo SPAN
 
 A spectrum analyzer for visualizing audio frequencies.
 
-- [ ] Visit https://www.voxengo.com/product/span/
-- [ ] Download and install the free VST3 plugin.
+- [x] Visit https://www.voxengo.com/product/span/
+- [x] Download and install the free VST3 plugin.
 
 Particularly useful for understanding bass synthesis,
 frequency distribution and mixing.
@@ -77,19 +77,19 @@ frequency distribution and mixing.
 
 An additional, open-source synthesizer.
 
-- [ ] Visit https://surge-synthesizer.github.io/
-- [ ] Download and install Surge XT.
+- [x] Visit https://surge-synthesizer.github.io/
+- [x] Download and install Surge XT.
 
 Vital is sufficient for our initial projects.
 
 ## 4. Configure Waveform Audio
 
-- [ ] Open Settings → Audio Devices.
-- [ ] Select Windows Audio as the device type.
-- [ ] Select your headphones or speakers as output.
-- [ ] Set sample rate to 44,100 Hz or 48,000 Hz.
-- [ ] Set buffer size to 256 or 512 samples.
-- [ ] Test audio output.
+- [x] Open Settings → Audio Devices.
+- [x] Select Windows Audio as the device type.
+- [x] Select your headphones or speakers as output.
+- [x] Set sample rate to 44,100 Hz or 48,000 Hz.
+- [x] Set buffer size to 256 or 512 samples.
+- [x] Test audio output.
 
 If audio crackles or stutters, increase the buffer size.
 
@@ -100,13 +100,13 @@ necessary for our initial projects.
 
 ## 5. Configure Plugins
 
-- [ ] Open Settings → Plugins.
-- [ ] Select Scan for Plugins.
-- [ ] Scan for new or updated VST3 plugins.
-- [ ] Verify Vital appears.
-- [ ] Verify Kilohearts effects appear.
-- [ ] Verify Valhalla Supermassive appears.
-- [ ] Verify Voxengo SPAN appears.
+- [x] Open Settings → Plugins.
+- [x] Select Scan for Plugins.
+- [x] Scan for new or updated VST3 plugins.
+- [x] Verify Vital appears.
+- [x] Verify Kilohearts effects appear.
+- [x] Verify Valhalla Supermassive appears.
+- [x] Verify Voxengo SPAN appears.
 
 Default Windows VST3 installation directory:
 
