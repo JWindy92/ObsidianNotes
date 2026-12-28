@@ -195,8 +195,8 @@ triggers the pad, the sample plays through to its end.
 
 Repeat the previous process for:
 
-- [ ] Snare track.
-- [ ] Hi-Hats track.
+- [x] Snare track.
+- [x] Hi-Hats track.
 
 For convenience, use the same MIDI note/pad on each
 of the three samplers, ideally note 36.
@@ -231,13 +231,13 @@ At 174 BPM, each bar lasts approximately 1.38 seconds.
 
 ## 4.2 — Create the Kick Pattern
 
-- [ ] Right-click the Kick track at the start of bar 17.
-- [ ] Select Insert Step Clip.
-- [ ] Double-click the clip to open its editor.
-- [ ] Ensure the pattern contains 16 steps.
-- [ ] Find the row corresponding to your loaded pad.
-- [ ] Click its row name to test that it plays the kick.
-- [ ] Disable any unwanted hits on other rows.
+- [x] Right-click the Kick track at the start of bar 17.
+- [x] Select Insert Step Clip.
+- [x] Double-click the clip to open its editor.
+- [x] Ensure the pattern contains 16 steps.
+- [x] Find the row corresponding to your loaded pad.
+- [x] Click its row name to test that it plays the kick.
+- [x] Disable any unwanted hits on other rows.
 
 Enable steps:
 
@@ -265,10 +265,10 @@ This is our basic two-step DnB rhythm.
 
 ## 4.4 — Loop the Pattern
 
-- [ ] Set the playhead at bar 17 and press I.
-- [ ] Set the playhead at bar 18 and press O.
-- [ ] Enable Loop in the transport.
-- [ ] Press Space to play.
+- [x] Set the playhead at bar 17 and press I.
+- [x] Set the playhead at bar 18 and press O.
+- [x] Enable Loop in the transport.
+- [x] Press Space to play.
 
 Listen to the drums repeating together.
 
