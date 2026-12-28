@@ -1,0 +1,6 @@
+- Reese basses
+- neurofunk growls
+- sub-bass
+- leads and risers
+- Atmospheric pads
+- melodic layers and cinematic introductions

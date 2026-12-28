@@ -17,7 +17,7 @@ Our primary digital audio workstation (DAW).
 - [x] Launch Waveform.
 - [x] Navigate to Settings → Licensing.
 - [x] Select Refresh Licenses and sign in.
-- [ ] Complete the first-run setup.
+- [x] Complete the first-run setup.
 
 Waveform Free has no trial expiration or track-count limit.
 
@@ -27,11 +27,11 @@ Our primary synthesizer for basslines, melodies,
 atmospheric textures and synthesized sound effects.
 
 - [x] Visit https://vital.audio/
-- [ ] Select the free Basic edition.
-- [ ] Create an account.
-- [ ] Download and run the installer.
-- [ ] Include the 64-bit VST3 plugin.
-- [ ] Leave the default installation path unchanged.
+- [x] Select the free Basic edition.
+- [x] Create an account.
+- [x] Download and run the installer.
+- [x] Include the 64-bit VST3 plugin.
+- [x] Leave the default installation path unchanged.
 
 ## 3. Install Additional Effects
 
