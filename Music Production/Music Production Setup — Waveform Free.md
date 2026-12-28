@@ -26,7 +26,7 @@ Waveform Free has no trial expiration or track-count limit.
 Our primary synthesizer for basslines, melodies,
 atmospheric textures and synthesized sound effects.
 
-- [ ] Visit https://vital.audio/
+- [x] Visit https://vital.audio/
 - [ ] Select the free Basic edition.
 - [ ] Create an account.
 - [ ] Download and run the installer.
