@@ -59,7 +59,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Music Production/$0 Music Production Setup.md",
+                "file": "Music Production/Music Production Setup — Waveform Free.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -67,7 +67,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "$0 Music Production Setup"
+              "title": "Music Production Setup — Waveform Free"
             }
           },
           {
@@ -311,7 +311,8 @@
   },
   "active": "93feed7017dee9f6",
   "lastOpenFiles": [
-    "Music Production/$0 Music Production Setup.md",
+    "Music Production/$0 Music Production Setup - (Ableton Free Trial).md",
+    "Music Production/Music Production Setup — Waveform Free.md",
     "Music Production",
     "Untitled.md",
     "Projects/Automated Assistant/Improvements & Bugs.md",
@@ -345,7 +346,6 @@
     "Creative/Art/Warmups and Exercises.md",
     "Reference/Troubleshooting/SSH Password Prompt Fix.md",
     "Reference/Troubleshooting",
-    "Reference/Comcast/Order Gateway Service (OGS).md",
     "Reference/Comcast/OGS",
     "Reference/Comcast/Innovation",
     "Creative/Art",
