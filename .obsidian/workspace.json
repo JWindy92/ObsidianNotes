@@ -57,10 +57,17 @@
             "id": "93feed7017dee9f6",
             "type": "leaf",
             "state": {
-              "type": "hearth-home-view",
-              "state": {},
-              "icon": "hearth-crystal",
-              "title": "Home"
+              "type": "markdown",
+              "state": {
+                "file": "Music Production/$0 Music Production Setup.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "$0 Music Production Setup"
             }
           },
           {
@@ -71,14 +78,29 @@
               "state": {
                 "file": "Projects/Automated Assistant/Improvements & Bugs.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Improvements & Bugs"
             }
+          },
+          {
+            "id": "d170c4d7cfcc944c",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -287,8 +309,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d191dc18537c99d6",
+  "active": "93feed7017dee9f6",
   "lastOpenFiles": [
+    "Music Production/$0 Music Production Setup.md",
+    "Music Production",
     "Untitled.md",
     "Projects/Automated Assistant/Improvements & Bugs.md",
     "Projects/Home Assistant/Issues.md",
@@ -322,12 +346,10 @@
     "Reference/Troubleshooting/SSH Password Prompt Fix.md",
     "Reference/Troubleshooting",
     "Reference/Comcast/Order Gateway Service (OGS).md",
-    "Reference/Comcast/OGS/Overview.md",
     "Reference/Comcast/OGS",
     "Reference/Comcast/Innovation",
     "Creative/Art",
     "Research/Sex Trafficking",
-    "Projects/Project Proteus",
     "Untitled 1.canvas"
   ]
 }
