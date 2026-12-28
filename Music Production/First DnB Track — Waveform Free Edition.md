@@ -172,16 +172,16 @@ We can replace or modify them later.
 
 ## 3.2 — Load the Kick Sampler
 
-- [ ] Select the Kick track.
-- [ ] Search for Micro Drum Sampler in the browser.
-- [ ] Drag it into the Kick track's plugin chain,
+- [x] Select the Kick track.
+- [x] Search for Micro Drum Sampler in the browser.
+- [x] Drag it into the Kick track's plugin chain,
       before Volume & Pan.
-- [ ] Double-click it to open the instrument.
-- [ ] Initialize its pads if prompted.
-- [ ] Select an empty pad.
-- [ ] Drag your chosen kick WAV from the browser
+- [x] Double-click it to open the instrument.
+- [x] Initialize its pads if prompted.
+- [x] Select an empty pad.
+- [x] Drag your chosen kick WAV from the browser
       directly onto that pad.
-- [ ] Click the pad to hear the sample.
+- [x] Click the pad to hear the sample.
 
 Important:
 
