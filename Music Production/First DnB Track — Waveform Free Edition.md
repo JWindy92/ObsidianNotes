@@ -451,11 +451,11 @@ and generally produce a coherent melody.
 
 ## 6.2 — Load Vital
 
-- [ ] Select the Melody track.
-- [ ] Search for Vital in the plugin browser.
-- [ ] Drag Vital into the track's plugin chain.
-- [ ] Double-click Vital.
-- [ ] Load or initialize a default patch.
+- [x] Select the Melody track.
+- [x] Search for Vital in the plugin browser.
+- [x] Drag Vital into the track's plugin chain.
+- [x] Double-click Vital.
+- [x] Load or initialize a default patch.
 
 We will build the sound ourselves.
 
