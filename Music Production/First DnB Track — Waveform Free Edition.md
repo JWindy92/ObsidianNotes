@@ -525,9 +525,9 @@ This produces a softer, evolving synth sound.
       from bar 17 up to bar 21.
 - [x] Press G to insert a MIDI clip.
 - [x] Double-click its header.
-- [ ] Open the Piano Roll in the Detail Editor.
-- [ ] Set the snap grid to 1/16.
-- [ ] Select the Pencil tool.
+- [x] Open the Piano Roll in the Detail Editor.
+- [x] Set the snap grid to 1/16.
+- [x] Select the Pencil tool.
 
 The piano roll works like this:
 
