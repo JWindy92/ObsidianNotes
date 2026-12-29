@@ -521,10 +521,10 @@ This produces a softer, evolving synth sound.
 
 ## 6.5 — Create a MIDI Clip
 
-- [ ] Select an empty region of the Melody track
+- [x] Select an empty region of the Melody track
       from bar 17 up to bar 21.
-- [ ] Press G to insert a MIDI clip.
-- [ ] Double-click its header.
+- [x] Press G to insert a MIDI clip.
+- [x] Double-click its header.
 - [ ] Open the Piano Roll in the Detail Editor.
 - [ ] Set the snap grid to 1/16.
 - [ ] Select the Pencil tool.
