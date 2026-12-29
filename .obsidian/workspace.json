@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Music Production/First DnB Track — Waveform Free Edition.md",
+                "file": "Daily/2026-12-29.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "First DnB Track — Waveform Free Edition"
+              "title": "2026-12-29"
+            }
+          },
+          {
+            "id": "92b0f5f309fbeee7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rhymin.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Rhymin"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -83,8 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "74d21db092ed5d22",
@@ -234,10 +251,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "93feed7017dee9f6",
+  "active": "92b0f5f309fbeee7",
   "lastOpenFiles": [
-    "Music Production/Glossary n Shit.md",
+    "Daily/2026-12-29.md",
+    "Rhymin.md",
+    "Rhymin n Steelin/Untitled.md",
+    "Rhymin n Steelin",
     "Music Production/First DnB Track — Waveform Free Edition.md",
+    "Music Production/Glossary n Shit.md",
     "Music Production/Music Production Setup — Waveform Free.md",
     "Music Production/Plugins Overview.md",
     "Music Production/$0 Music Production Setup - (Ableton Free Trial).md",
@@ -262,19 +283,15 @@
     "Creative/Film/The Matrix.md",
     "Creative/Art/Ornamental Illustration Resources.md",
     "Daily/2026-12-02.md",
-    "Creative/Film/Children Of The Corn.md",
     "Creative/Film",
     "Pasted image 20261005115948.png",
     "Attachments",
     "Pasted image 20261125103955.png",
-    "Daily/2026-11-25.md",
-    "Research Topics.md",
     "Untitled.canvas",
     "Reference/Troubleshooting",
     "Reference/Comcast/OGS",
     "Reference/Comcast/Innovation",
     "Creative/Art",
-    "Research/Sex Trafficking",
     "Untitled 1.canvas"
   ]
 }
