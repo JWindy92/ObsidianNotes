@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Daily/2026-12-29.md",
+                "file": "Music Production/First DnB Track — Waveform Free Edition.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-29"
+              "title": "First DnB Track — Waveform Free Edition"
             }
           },
           {
@@ -41,8 +41,7 @@
               "title": "Rhymin"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -251,7 +250,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "92b0f5f309fbeee7",
+  "active": "93feed7017dee9f6",
   "lastOpenFiles": [
     "Daily/2026-12-29.md",
     "Rhymin.md",
